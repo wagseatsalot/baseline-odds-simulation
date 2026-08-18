@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T17:30:00Z",
+  "_captured_run_id": "r_00635c34ce4441d69331bde509a412a0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote parms (3 rows, 6 columns).",
+    "NOTE: Wrote cohort (100 rows, 7 columns).",
+    "pi00=0.386  pi10=0.314  pi01=0.114  pi11=0.186",
+    "NOTE: Macro variable NRUNS =        3"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

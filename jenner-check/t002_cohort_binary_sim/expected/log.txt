@@ -1,0 +1,87 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA parms
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote parms (3 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Macro variable NRUNS =        3
+NOTE: PROC SQL statement used.
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+pi00=0.386  pi10=0.314  pi01=0.114  pi11=0.186
+NOTE: DATA cohort
+
+
+NOTE: Wrote cohort (100 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.02 seconds
+  cpu   0.02 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset cases has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable MEANCASES =       26
+NOTE: PROC SQL statement used.
+run 1: meancases=      26
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+pi00=0.386  pi10=0.314  pi01=0.114  pi11=0.186
+NOTE: DATA cohort
+
+
+NOTE: Wrote cohort (100 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset cases has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable MEANCASES =       25
+NOTE: PROC SQL statement used.
+run 2: meancases=      25
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+pi00=0.386  pi10=0.314  pi01=0.114  pi11=0.186
+NOTE: DATA cohort
+
+
+NOTE: Wrote cohort (100 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset cases has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SQL 
+
+NOTE: Macro variable MEANCASES =       27
+NOTE: PROC SQL statement used.
+run 3: meancases=      27
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+There will be        3 runs

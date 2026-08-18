@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_make_counter_matched",
+  "source_file": "cm/make_counter_matched.sas",
+  "source_blob_sha": "ba70b0bbc14a7e3ec3e5503fdd1480c8a3b144c6",
+  "source_commit": "086c370019909702def9c5bf61e7af7588869b75",
+  "notes": "Unmodified %make_counter_matched macro body from the repo, called with a small hand-built mock risk-set dataset (4 counter-matched clusters, 15 subjects) shaped like the `cm` dataset make_cm.sas produces. The macro is never called with reachable data anywhere in the repo outside the full simulation pipeline, so this is a caller bundle exercising its PROC FREQ / PROC SORT / dynamic-array-sizing DATA step logic directly."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cohort_binary_sim",
+  "source_file": "cm/binary/cm_binary.sas + cm/binary/parms_binary.sas",
+  "source_blob_sha": "d478c4eb768307a384381c6f90fda5016fbbb05a",
+  "source_commit": "086c370019909702def9c5bf61e7af7588869b75",
+  "notes": "Reproduces the %cm_binary pi-parameterization (quadratic solve for pi11) and cohort simulation DATA step, driven by the repo's own parms_binary.sas datalines verbatim; scaled n/ntrials down for a fast bundle run. Exercises PROC SQL into:, symput, ranuni, and PROC MEANS/SUMMARY over the simulated cohort."
+}
