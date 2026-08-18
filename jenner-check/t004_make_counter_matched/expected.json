@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T17:40:00Z",
+  "_captured_run_id": "r_be0a1b81f8a54e05b33e4297d05c1599",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote case_cont (4 rows, 17 columns).",
+    "maximum set size: 4",
+    "maximum case set size: 1",
+    "NOTE: PROC PRINT completed: 4 observations printed, 17 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

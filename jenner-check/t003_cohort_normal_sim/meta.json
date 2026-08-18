@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_cohort_normal_sim",
+  "source_file": "cm/normal/cm_normal.sas",
+  "source_blob_sha": "a1b0f5a272aaf129df12cac72b80f2460b35a1df",
+  "source_commit": "086c370019909702def9c5bf61e7af7588869b75",
+  "notes": "Reproduces %cm_normal's continuous-covariate cohort simulation (rand('normal') clustered covariate, counter-matching indicator c=(z>=0), disease draw) and the per-cluster summary steps, scaled down for a fast bundle run. cm/normal/driver.sas references a parms_normal.sas that does not exist in the repo, so lambda0/rho2/or_z are set directly with values matching the shape used elsewhere in the paper (baseline odds, intra-cluster correlation, OR over upper/lower 5th percentile)."
+}
